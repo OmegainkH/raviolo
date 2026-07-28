@@ -1,0 +1,21 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1785243745
+camera_a.tscn::PackedScene::6312019778827469330::1770212422::0::1::::<><><>0<>0<><>::uid://dd0gafvkupxml::::res://asset 2d/Untitled.png<>uid://bk01clt8hhttx::::res://asset 2d/Untitled_2.png
+icon.svg::CompressedTexture2D::67274716190862127::1770180434::1785243745::1::::<><><>0<>0<>a5fe80a1bba4861d564c531b9d75780a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+inv.gdshader::Shader::5212122854730230149::1770915473::0::1::::<><><>0<>0<><>::
+main.tscn::PackedScene::6590681690897104505::1779278348::0::1::::<><><>0<>0<><>::uid://dd0gafvkupxml::::res://asset 2d/Untitled.png<>uid://bk01clt8hhttx::::res://asset 2d/Untitled_2.png<>uid://ubxvp36ytrid::::res://script/Area3d_trigger.gd<>uid://u45prawejdph::::res://cavia/Cavia.tscn<>uid://cgi15wu616ybl::::res://inv.gdshader<>uid://bcxotqc5qvgd0::::res://script/sfondo.gd<>uid://dyw4xahyn31uk::::res://asset 2d/20240205_camera 2_00FM.png
+prova box invisibile.tscn::PackedScene::9220880228527418095::1770338246::0::1::::<><><>0<>0<><>::uid://cgi15wu616ybl::::res://inv.gdshader
+README.md::TextFile::-1::1785239687::0::1::::<><><>0<>0<><>::
+scena_1.tscn::PackedScene::4718962828007073400::1779278336::0::1::::<><><>0<>0<><>::
+::res://asset 2d/::1772533421
+20240205_camera 2_00FM.png::CompressedTexture2D::8891012486954020234::1770256472::1785243745::1::::<><><>0<>0<>afeab8ecfb8626bdcf754fdb0e1de4f9<>res://.godot/imported/20240205_camera 2_00FM.png-e41b52ab28187800ad284e2f9088b7ad.s3tc.ctex::
+Untitled.png::CompressedTexture2D::7421802623340834487::1770183036::1785243745::1::::<><><>0<>0<>2632d29a54c3c67d71436466c3c07418<>res://.godot/imported/Untitled.png-d57e0965a74f8678b8de012428ad7698.s3tc.ctex::
+Untitled_2.png::CompressedTexture2D::3141501385941813745::1770186518::1785243745::1::::<><><>0<>0<>ed8b865f6412da4aee1f9a47862e5aa4<>res://.godot/imported/Untitled_2.png-75b3d7b78169e1cd700a346faa074a8f.s3tc.ctex::
+::res://asset 3d/::1785179511
+::res://cavia/::1770673503
+Cavia.gd::GDScript::5633310698571656805::1770337672::0::1::::<>CharacterBody3D<><>0<>0<><>::
+Cavia.tscn::PackedScene::1465493018222183385::1770338494::0::1::::<><><>0<>0<><>::uid://cmi22lvbj66d2::::res://cavia/Cavia.gd
+::res://material/::1770640416
+::res://script/::1770673503
+Area3d_trigger.gd::GDScript::1407276075566451663::1770376598::0::1::::<>Area3D<><>0<>0<><>::
+sfondo.gd::GDScript::2575163872143951871::1770376634::0::1::::<>MeshInstance3D<><>0<>0<><>::

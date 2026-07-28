@@ -1,0 +1,315 @@
+[gd_scene format=4 uid="uid://c05ttguva52hp"]
+
+[ext_resource type="Texture2D" uid="uid://dd0gafvkupxml" path="res://asset 2d/Untitled.png" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bk01clt8hhttx" path="res://asset 2d/Untitled_2.png" id="2_1bvp3"]
+[ext_resource type="Script" uid="uid://ubxvp36ytrid" path="res://script/Area3d_trigger.gd" id="3_7mycd"]
+[ext_resource type="PackedScene" uid="uid://u45prawejdph" path="res://cavia/Cavia.tscn" id="3_lquwl"]
+[ext_resource type="Shader" uid="uid://cgi15wu616ybl" path="res://inv.gdshader" id="4_1bvp3"]
+[ext_resource type="Script" uid="uid://bcxotqc5qvgd0" path="res://script/sfondo.gd" id="6_5vw27"]
+[ext_resource type="Texture2D" uid="uid://dyw4xahyn31uk" path="res://asset 2d/20240205_camera 2_00FM.png" id="6_272bh"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7mycd"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+energy_multiplier = 1.5
+
+[sub_resource type="Sky" id="Sky_272bh"]
+sky_material = SubResource("ProceduralSkyMaterial_7mycd")
+
+[sub_resource type="Environment" id="Environment_5vw27"]
+background_mode = 2
+sky = SubResource("Sky_272bh")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_272bh"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lquwl"]
+render_priority = 0
+shader = ExtResource("4_1bvp3")
+shader_parameter/_color = Color(0, 0, 0, 1)
+shader_parameter/sphere_size = 3.0
+shader_parameter/player_pos = Vector3(0, 0, 0)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_272bh"]
+render_priority = 0
+shader = ExtResource("4_1bvp3")
+shader_parameter/_color = Color(0, 0, 0, 1)
+shader_parameter/sphere_size = 3.0
+shader_parameter/player_pos = Vector3(0, 0, 0)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7mycd"]
+render_priority = 0
+shader = ExtResource("4_1bvp3")
+shader_parameter/_color = Color(0, 0, 0, 1)
+shader_parameter/sphere_size = 3.0
+shader_parameter/player_pos = Vector3(0, 0, 0)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5vw27"]
+render_priority = 0
+shader = ExtResource("4_1bvp3")
+shader_parameter/_color = Color(0, 0, 0, 1)
+shader_parameter/sphere_size = 3.0
+shader_parameter/player_pos = Vector3(0, 0, 0)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kek77"]
+render_priority = 0
+shader = ExtResource("4_1bvp3")
+shader_parameter/_color = Color(0, 0, 0, 1)
+shader_parameter/sphere_size = 3.0
+shader_parameter/player_pos = Vector3(0, 0, 0)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4c57u"]
+render_priority = 0
+shader = ExtResource("4_1bvp3")
+shader_parameter/_color = Color(0, 0, 0, 1)
+shader_parameter/sphere_size = 3.0
+shader_parameter/player_pos = Vector3(0, 0, 0)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7mycd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4c57u"]
+albedo_texture = ExtResource("1_h2yge")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l5aed"]
+resource_name = "Untitled.001"
+vertex_color_use_as_albedo = true
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.0
+texture_repeat = false
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_hjsjg"]
+_surfaces = [{
+"aabb": AABB(-0.008888889, -0.005, 0, 0.017777778, 0.01, 1e-05),
+"format": 34359742465,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"name": "Untitled.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("tKIRPArXozsAAAAAtKIRPArXo7sAAAAAtKIRvArXo7sAAAAAtKIRvArXozsAAAAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_efxa6"]
+resource_name = "Untitled_001"
+_surfaces = [{
+"aabb": AABB(-0.008888889, -0.005, 0, 0.017777778, 0.01, 1e-05),
+"attribute_data": PackedByteArray("AACAPwAAAAAAAIA/AACAPwAAAAAAAIA/AAAAAAAAAAA="),
+"format": 34359742487,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"material": SubResource("StandardMaterial3D_l5aed"),
+"name": "Untitled.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("tKIRPArXozsAAAAAtKIRPArXo7sAAAAAtKIRvArXo7sAAAAAtKIRvArXozsAAAAA/3//f////7//f/9/////v/9//3////+//3//f////78=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_hjsjg")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dg77c"]
+transparency = 1
+albedo_texture = ExtResource("2_1bvp3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_05is5"]
+resource_name = "Untitled_2"
+vertex_color_use_as_albedo = true
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.0
+texture_repeat = false
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_qhfin"]
+_surfaces = [{
+"aabb": AABB(-0.008888889, -0.005, 0, 0.017777778, 0.01, 1e-05),
+"format": 34359742465,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"name": "Untitled_2",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("tKIRPArXozsAAAAAtKIRPArXo7sAAAAAtKIRvArXo7sAAAAAtKIRvArXozsAAAAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ycdy4"]
+resource_name = "Untitled_2"
+_surfaces = [{
+"aabb": AABB(-0.008888889, -0.005, 0, 0.017777778, 0.01, 1e-05),
+"attribute_data": PackedByteArray("AACAPwAAAAAAAIA/AACAPwAAAAAAAIA/AAAAAAAAAAA="),
+"format": 34359742487,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"material": SubResource("StandardMaterial3D_05is5"),
+"name": "Untitled_2",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("tKIRPArXozsAAAAAtKIRPArXo7sAAAAAtKIRvArXo7sAAAAAtKIRvArXozsAAAAA/3//f////7//f/9/////v/9//3////+//3//f////78=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_qhfin")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5vw27"]
+albedo_texture = ExtResource("6_272bh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6kub6"]
+resource_name = "20240205_camera 2_00FM"
+vertex_color_use_as_albedo = true
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.0
+texture_repeat = false
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_kek77"]
+_surfaces = [{
+"aabb": AABB(-5.9604643e-10, -0.01, -6.315935e-17, 0.017777776, 0.01, 1e-05),
+"format": 34359742465,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"name": "20240205_camera 2_00FM",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("s6KRPAAAAACzopGks6KRPArXI7yzopGkCtcjsArXI7wK1yMYCtcjsAAAAAAK1yMY")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_4c57u"]
+resource_name = "20240205_camera 2_00FM"
+_surfaces = [{
+"aabb": AABB(-5.9604643e-10, -0.01, -6.315935e-17, 0.017777776, 0.01, 1e-05),
+"attribute_data": PackedByteArray("AACAPwAAAAAAAIA/AACAPwAAAAAAAIA/AAAAAAAAAAA="),
+"format": 34359742487,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgADAAAA"),
+"material": SubResource("StandardMaterial3D_6kub6"),
+"name": "20240205_camera 2_00FM",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("s6KRPAAAAACzopGks6KRPArXI7yzopGkCtcjsArXI7wK1yMYCtcjsAAAAAAK1yMY/3//f////7//f/9/////v/9//3////+//3//f////78=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_kek77")
+
+[node name="main" type="Node3D" unique_id=1595151551]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1595657265]
+environment = SubResource("Environment_5vw27")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=968215445]
+transform = Transform3D(-0.8660254, -0.43301275, 0.25, 0.25000003, 0.05801265, 0.96650636, -0.43301275, 0.899519, 0.058012776, 3, 16, -13)
+light_color = Color(0.9882353, 0.8745098, 0.3019608, 1)
+light_energy = 0.47
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 0.0
+shadow_enabled = true
+sky_mode = 1
+
+[node name="camera 1" type="Camera3D" parent="." unique_id=1540511985]
+transform = Transform3D(-235.962, 166.85033, -235.21655, 2.4862637e-05, 235.962, 332.64645, 235.96199, 166.85031, -235.21657, -18.7518, 35.76364, -39.15851)
+current = true
+fov = 22.895193
+near = 0.1
+far = 100.0
+
+[node name="Area3D" type="Area3D" parent="camera 1" unique_id=213646271]
+transform = Transform3D(1.0000001, 0, -5.9604645e-08, -2.9802322e-08, 1.0000002, 5.9604645e-08, -1.1920929e-07, 5.9604645e-08, 1, 3.5355349, 0.79289246, -2.2071075)
+script = ExtResource("3_7mycd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="camera 1/Area3D" unique_id=567421152]
+transform = Transform3D(5.11143, 17.292345, 0.011362988, -3.5801291, 12.172181, 3.3011117, 3.6126456, -12.403789, 3.2553172, -7.1454268, -4.040998, -38.016)
+shape = SubResource("BoxShape3D_272bh")
+debug_color = Color(0, 0.6, 0.69803923, 0.6313726)
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=192157074]
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=361562746]
+transform = Transform3D(8.1675, 0, 0, 0, 0.3, 0, 0, 0, 36.009605, 2.8, 5, -12)
+material = SubResource("ShaderMaterial_lquwl")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=358601237]
+transform = Transform3D(8.316001, 0, 0, 0, 1, 0, 0, 0, 0.7, 3, 6, -30)
+material = SubResource("ShaderMaterial_272bh")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1049986618]
+transform = Transform3D(-1.6324628e-06, -4.371136e-08, -0.4899997, 1.6324628e-06, 0.99999946, -2.1418565e-08, 37.3464, -4.371136e-08, -2.1418563e-08, 5.75, 6, -12)
+material = SubResource("ShaderMaterial_7mycd")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1618465773]
+transform = Transform3D(-7.82551e-06, 0, 0.2700006, 0, 1, 0, -17.902681, 0, -1.1802104e-09, -1, 6, -21.195)
+material = SubResource("ShaderMaterial_5vw27")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1891436558]
+transform = Transform3D(1.8, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -11)
+material = SubResource("ShaderMaterial_kek77")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1541984682]
+transform = Transform3D(3.2399998, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, 6, -10.95)
+material = SubResource("ShaderMaterial_4c57u")
+
+[node name="camera_2" type="Camera3D" parent="." unique_id=773978397]
+transform = Transform3D(1.1920929e-07, -0.7071067, 0.7071068, 1.4901161e-07, 0.7071068, 0.7071067, -1, 2.107344e-08, 1.8966081e-07, 21.227743, 27.098642, -5.76315)
+current = true
+fov = 22.895193
+near = 0.1
+far = 100.0
+
+[node name="Area3D" type="Area3D" parent="camera_2" unique_id=1418430823]
+transform = Transform3D(1, 7.1054274e-15, -1.4210855e-14, 0, 1, 3.996806e-15, 0, 3.996806e-15, 1, 0, 0, 0)
+script = ExtResource("3_7mycd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="camera_2/Area3D" unique_id=1602232213]
+transform = Transform3D(0.017921034, 18.159851, 0.032373086, -5.077441, -0.05411584, 3.4419804, 5.109928, -0.11744342, 3.4199824, -3.899, -1.748, -28.445)
+shape = SubResource("BoxShape3D_7mycd")
+
+[node name="Cavia" parent="." unique_id=1288774024 instance=ExtResource("3_lquwl")]
+transform = Transform3D(-4.371139e-08, -4.371139e-08, -1, 4.371139e-08, 1, -4.371139e-08, 1, -4.371139e-08, -4.3711385e-08, 5, 5.155, -29)
+
+[node name="sfondo_1A" type="MeshInstance3D" parent="." unique_id=15631477]
+transform = Transform3D(-1943.723, 1374.4196, -1374.4197, 0, 1943.723, 1943.723, 1943.723, 1374.4197, -1374.4197, 15.301841, -12.589887, -4.8676043)
+visible = false
+material_override = SubResource("StandardMaterial3D_4c57u")
+mesh = SubResource("ArrayMesh_efxa6")
+script = ExtResource("6_5vw27")
+
+[node name="sfondo_1B" type="MeshInstance3D" parent="." unique_id=1801664541]
+auto_translate_mode = 1
+transform = Transform3D(-556.79297, 393.7119, -393.71194, 0, 556.7928, 556.7928, 556.79297, 393.71194, -393.71194, -9.243, 22.214, -29.457)
+visible = false
+material_override = SubResource("StandardMaterial3D_dg77c")
+cast_shadow = 0
+lod_bias = 0.001
+mesh = SubResource("ArrayMesh_ycdy4")
+script = ExtResource("6_5vw27")
+
+[node name="sfondo_2A" type="MeshInstance3D" parent="." unique_id=1488849633]
+transform = Transform3D(0.0001607202, -954.3365, 954.33636, 2.910383e-11, 954.3363, 954.3364, -1349.6353, -8.106231e-05, 8.106232e-05, -7.0559597, 8.340981, 6.2115498)
+visible = false
+material_override = SubResource("StandardMaterial3D_5vw27")
+mesh = SubResource("ArrayMesh_4c57u")
+script = ExtResource("6_5vw27")
+
+[connection signal="body_entered" from="camera 1/Area3D" to="camera 1/Area3D" method="enter_trigger"]
+[connection signal="body_entered" from="camera 1/Area3D" to="sfondo_1A" method="enter_trigger"]
+[connection signal="body_entered" from="camera 1/Area3D" to="sfondo_1B" method="enter_trigger"]
+[connection signal="body_exited" from="camera 1/Area3D" to="camera 1/Area3D" method="exit_trigger"]
+[connection signal="body_exited" from="camera 1/Area3D" to="sfondo_1A" method="exit_trigger"]
+[connection signal="body_exited" from="camera 1/Area3D" to="sfondo_1B" method="exit_trigger"]
+[connection signal="body_entered" from="camera_2/Area3D" to="camera_2/Area3D" method="enter_trigger"]
+[connection signal="body_entered" from="camera_2/Area3D" to="sfondo_2A" method="enter_trigger"]
+[connection signal="body_exited" from="camera_2/Area3D" to="camera_2/Area3D" method="exit_trigger"]
+[connection signal="body_exited" from="camera_2/Area3D" to="sfondo_2A" method="exit_trigger"]
+[connection signal="child_entered_tree" from="sfondo_1A" to="sfondo_1A" method="enter_trigger"]
+[connection signal="child_exiting_tree" from="sfondo_1A" to="sfondo_1A" method="exit_trigger"]
+[connection signal="child_entered_tree" from="sfondo_1B" to="sfondo_1B" method="enter_trigger"]
+[connection signal="child_exiting_tree" from="sfondo_1B" to="sfondo_1B" method="exit_trigger"]
+[connection signal="child_entered_tree" from="sfondo_2A" to="sfondo_2A" method="enter_trigger"]
+[connection signal="child_exiting_tree" from="sfondo_2A" to="sfondo_2A" method="exit_trigger"]

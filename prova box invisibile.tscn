@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d4mwsyaerllgp"]
+
+[ext_resource type="Shader" uid="uid://cgi15wu616ybl" path="res://inv.gdshader" id="1_pbxra"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_tfytq"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8ru6i"]
+render_priority = 0
+shader = ExtResource("1_pbxra")
+shader_parameter/_color = Color(0.8047426, 0.80474263, 0.8047426, 1)
+shader_parameter/sphere_size = 6.0
+shader_parameter/player_pos = Vector3(0, 0, 0)
+
+[node name="Node3D" type="Node3D" unique_id=1505879503]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1803238107]
+mesh = SubResource("BoxMesh_tfytq")
+surface_material_override/0 = SubResource("ShaderMaterial_8ru6i")

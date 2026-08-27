@@ -19,6 +19,11 @@ config/icon="res://icon.svg"
 
 project/assembly_name="20260204_test_pre_render_background_01FM"
 
+[filesystem]
+
+import/blender/enabled=false
+import/blender/enabled.linux=true
+
 [input]
 
 W={

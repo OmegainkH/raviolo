@@ -1,23 +1,54 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1786967667
+::res://::1789391140
 camera_a.tscn::PackedScene::6312019778827469330::1770212422::0::1::::<><><>0<>0<><>::uid://dd0gafvkupxml::::res://asset 2d/Untitled.png<>uid://bk01clt8hhttx::::res://asset 2d/Untitled_2.png
 icon.svg::CompressedTexture2D::67274716190862127::1770180434::1785243745::1::::<><><>0<>0<>a5fe80a1bba4861d564c531b9d75780a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 inv.gdshader::Shader::5212122854730230149::1770915473::0::1::::<><><>0<>0<><>::
-main.tscn::PackedScene::6590681690897104505::1785248161::0::1::::<><><>0<>0<><>::uid://dd0gafvkupxml::::res://asset 2d/Untitled.png<>uid://bk01clt8hhttx::::res://asset 2d/Untitled_2.png<>uid://ubxvp36ytrid::::res://script/Area3d_trigger.gd<>uid://u45prawejdph::::res://cavia/Cavia.tscn<>uid://cgi15wu616ybl::::res://inv.gdshader<>uid://bcxotqc5qvgd0::::res://script/sfondo.gd<>uid://dyw4xahyn31uk::::res://asset 2d/20240205_camera 2_00FM.png
+main.tscn::PackedScene::6590681690897104505::1789041220::0::1::::<><><>0<>0<><>::uid://dd0gafvkupxml::::res://asset 2d/Untitled.png<>uid://bk01clt8hhttx::::res://asset 2d/Untitled_2.png<>uid://ubxvp36ytrid::::res://script/Area3d_trigger.gd<>uid://u45prawejdph::::res://cavia/Cavia.tscn<>uid://cgi15wu616ybl::::res://inv.gdshader<>uid://bcxotqc5qvgd0::::res://script/sfondo.gd<>uid://dyw4xahyn31uk::::res://asset 2d/20240205_camera 2_00FM.png
 prova box invisibile.tscn::PackedScene::9220880228527418095::1770338246::0::1::::<><><>0<>0<><>::uid://cgi15wu616ybl::::res://inv.gdshader
 README.md::TextFile::-1::1785239687::0::1::::<><><>0<>0<><>::
 scena_1.tscn::PackedScene::4718962828007073400::1779278336::0::1::::<><><>0<>0<><>::
-::res://asset 2d/::1785243745
+::res://asset 2d/::1787907320
 20240205_camera 2_00FM.png::CompressedTexture2D::8891012486954020234::1770256472::1785243745::1::::<><><>0<>0<>afeab8ecfb8626bdcf754fdb0e1de4f9<>res://.godot/imported/20240205_camera 2_00FM.png-e41b52ab28187800ad284e2f9088b7ad.s3tc.ctex::
 Untitled.png::CompressedTexture2D::7421802623340834487::1770183036::1785243745::1::::<><><>0<>0<>2632d29a54c3c67d71436466c3c07418<>res://.godot/imported/Untitled.png-d57e0965a74f8678b8de012428ad7698.s3tc.ctex::
 Untitled_2.png::CompressedTexture2D::3141501385941813745::1770186518::1785243745::1::::<><><>0<>0<>ed8b865f6412da4aee1f9a47862e5aa4<>res://.godot/imported/Untitled_2.png-75b3d7b78169e1cd700a346faa074a8f.s3tc.ctex::
+::res://asset 2d/scena_3a/::1788445573
+camera_1_3a.png::CompressedTexture2D::8715082794351436346::1788355657::1788356433::1::::<><><>0<>0<>205047baa59f6fa2c9c1666083a2ea99<>res://.godot/imported/camera_1_3a.png-48d94139f95f05c2c45d60477710bd06.s3tc.ctex::
+camera_2b_3a.png::CompressedTexture2D::5599336033913468056::1788443076::1788443331::1::::<><><>0<>0<>68ea360cb12bac4d5895ae01af75a4a5<>res://.godot/imported/camera_2b_3a.png-e35db7597fde9fce60808b8d761e27a5.s3tc.ctex::
+camera_2_3a.png::CompressedTexture2D::699585281164038224::1788355682::1788357577::1::::<><><>0<>0<>0d475b3c6ebf38551be4c8bf47a00885<>res://.godot/imported/camera_2_3a.png-24b9a6e31e5d0cd0cb2b1811269cf452.s3tc.ctex::
+camera_3_3a.png::CompressedTexture2D::6017842545824291570::1788355692::1788357583::1::::<><><>0<>0<>7331be43b649dbdaf58b26cf0d4f1c9a<>res://.godot/imported/camera_3_3a.png-5bb6e96e54cca956e587693b48fcccb3.s3tc.ctex::
+camera_4_3a.png::CompressedTexture2D::6819224412775044587::1788355710::1788357602::1::::<><><>0<>0<>866dac0e99ef5b2079090bd59a7144e8<>res://.godot/imported/camera_4_3a.png-b3373e1d43ac6e66848b02207dc8e2cd.s3tc.ctex::
+camera_5_3a.png::CompressedTexture2D::1978640176271533729::1788355722::1788357607::1::::<><><>0<>0<>05524adc3652e3116b39d50e8172fe81<>res://.godot/imported/camera_5_3a.png-bbd89cd92e792cdada156af3888e0846.s3tc.ctex::
+camera_6b_3a.png::CompressedTexture2D::614127199634611053::1788355752::1788357616::1::::<><><>0<>0<>b0647c20b769e103512e74363b83bca8<>res://.godot/imported/camera_6b_3a.png-4e38e3525481341ec289c5aa53f7d644.s3tc.ctex::
+camera_6_3a.png::CompressedTexture2D::2998435050104952097::1788355735::1788357670::1::::<><><>0<>0<>66ae8b78f6a3610adf9f0b9ccb2b8735<>res://.godot/imported/camera_6_3a.png-c882e7a6d773d91b20b46667dd68095f.s3tc.ctex::
+camera_7b_3a.png::CompressedTexture2D::7231680594023867541::1788350053::1788445573::1::::<><><>0<>0<>0d3c51c6e4fa30e15014d5c47da873ed<>res://.godot/imported/camera_7b_3a.png-c8496e4d5b4e8b601b12fe2ea56ce363.s3tc.ctex::
+camera_7_3a.png::CompressedTexture2D::4378384932835884911::1788355763::1788357683::1::::<><><>0<>0<>79a34dd2f5a713bc74b3a167d79882d8<>res://.godot/imported/camera_7_3a.png-209be924a3ecb01ff17346f210018025.s3tc.ctex::
+camera_8b_3a.png::CompressedTexture2D::6124295151540594389::1788355841::1788357712::1::::<><><>0<>0<>7cd1fa076312a2ea845e5a935d6cd70e<>res://.godot/imported/camera_8b_3a.png-77de3ffeff029a13983577856e025bb9.s3tc.ctex::
+camera_8_3a.png::CompressedTexture2D::666933176222429396::1788355822::1788357705::1::::<><><>0<>0<>a9a296d0d533343f7fe6235059afa37d<>res://.godot/imported/camera_8_3a.png-8bc8881885104cc9c16cd0d6dabadcb9.s3tc.ctex::
+camera_9_3a.png::CompressedTexture2D::1198173947483586394::1788355922::1788357727::1::::<><><>0<>0<>c50564854951fb68ed535bc3805e5b1d<>res://.godot/imported/camera_9_3a.png-f4437a80ae0b46a7d3bf833d00f5d688.s3tc.ctex::
+camera_10_3a.png::CompressedTexture2D::3353621567533178193::1788355942::1788357736::1::::<><><>0<>0<>7ab25edbfbf78b10e87219c1531db415<>res://.godot/imported/camera_10_3a.png-8c7f0dda0a98b069031ea741880bc94a.s3tc.ctex::
+camera_11b_3a.png::CompressedTexture2D::7219549318516664776::1788355966::1788357749::1::::<><><>0<>0<>2e304443bc8ea087da1c92cc9017b4a1<>res://.godot/imported/camera_11b_3a.png-3b10444fbc67026c6f6716f1209991c0.s3tc.ctex::
+camera_11_3a.png::CompressedTexture2D::6531094170492490167::1788355954::1788357744::1::::<><><>0<>0<>b1d9ef729a7465ce4318130074736174<>res://.godot/imported/camera_11_3a.png-5176770073b69c950545b19a3e21da40.s3tc.ctex::
+camera_12b_3a.png::CompressedTexture2D::4829458524717485038::1788355988::1788357764::1::::<><><>0<>0<>c350b4f0cbb1d13a88275398dd3441c7<>res://.godot/imported/camera_12b_3a.png-b5e6e77578fd378cb06a8c3be44c0588.s3tc.ctex::
+camera_12_3a.png::CompressedTexture2D::5947081295264875759::1788355978::1788357759::1::::<><><>0<>0<>17eb8d759c59d9d79d354e330d4c0682<>res://.godot/imported/camera_12_3a.png-a57728ba3997c715c9ddc6c07c9debf5.s3tc.ctex::
+camera_14b_3a.png::CompressedTexture2D::2695726113370577098::1788356011::1788357784::1::::<><><>0<>0<>0d87f9ded661815fc2b43113b6134dc9<>res://.godot/imported/camera_14b_3a.png-e5cb8b3d3b9a623ec389df1ea747ac0a.s3tc.ctex::
+camera_14_3a.png::CompressedTexture2D::2942649138594966556::1788356000::1788357777::1::::<><><>0<>0<>3d082d4a4c0dde6300042b6edcea89cb<>res://.godot/imported/camera_14_3a.png-3a52a1c216065df61bc8e63e8f09ade2.s3tc.ctex::
+camera_15_3a.png::CompressedTexture2D::5905023650884732281::1788356024::1788357791::1::::<><><>0<>0<>61a28db79a9fc51e0e681a007c84a841<>res://.godot/imported/camera_15_3a.png-825646de9a7d8b376409f6c9cf42b4bc.s3tc.ctex::
+camera_16b_3a.png::CompressedTexture2D::5880480787815208607::1788356052::1788357804::1::::<><><>0<>0<>e812b3ca21f4082bb5c59b132d433510<>res://.godot/imported/camera_16b_3a.png-6300225260e0361b31e48fb2a1f6783c.s3tc.ctex::
+camera_16_3a.png::CompressedTexture2D::1812128346527307081::1788356041::1788357798::1::::<><><>0<>0<>58b3798497ac14637a809df20e645e4a<>res://.godot/imported/camera_16_3a.png-47bf193881990072405d16b12653b835.s3tc.ctex::
 ::res://asset 3d/::1785179511
-::res://cavia/::1770673503
-Cavia.gd::GDScript::5633310698571656805::1770337672::0::1::::<>CharacterBody3D<><>0<>0<><>::
-Cavia.tscn::PackedScene::1465493018222183385::1770338494::0::1::::<><><>0<>0<><>::uid://cmi22lvbj66d2::::res://cavia/Cavia.gd
+::res://blender_render/::1788443273
+render_3a_01FM.fbx::PackedScene::5443385775636769597::1788443270::1788443273::1::::<><><>0<>0<>408a4323d270b554f9d035c5f5950430<>res://.godot/imported/render_3a_01FM.fbx-338fc05a35214ce7b53427c16b8d53c6.scn::
+::res://blender_scene/::1788446779
+scena_3a.fbx::PackedScene::8797259174067537044::1788446776::1788446779::1::::<><><>0<>0<>3f3f3355f4933dad6460841832d0a26b<>res://.godot/imported/scena_3a.fbx-58ff044909ce5001350861bd29bd9b94.scn::
+::res://cavia/::1788609263
+Cavia.gd::GDScript::5633310698571656805::1788609263::0::1::::<>CharacterBody3D<><>0<>0<><>::
+Cavia.tscn::PackedScene::1465493018222183385::1788548005::0::1::::<><><>0<>0<><>::uid://cmi22lvbj66d2::::res://cavia/Cavia.gd
 ::res://material/::1770640416
-::res://script/::1770673503
-Area3d_trigger.gd::GDScript::1407276075566451663::1770376598::0::1::::<>Area3D<><>0<>0<><>::
-sfondo.gd::GDScript::2575163872143951871::1770376634::0::1::::<>MeshInstance3D<><>0<>0<><>::
-::res://tscn/::1785248545
-scena_3a.tscn::PackedScene::8898089749279073980::1785248545::0::1::::<><><>0<>0<><>::
+::res://script/::1789041129
+Area3d_trigger.gd::GDScript::1407276075566451663::1789041109::0::1::::<>Area3D<><>0<>0<><>::
+camera_v2.gd::GDScript::3405451076315134418::1788787880::0::1::::<>Area3D<><>0<>0<><>::
+sfondo.gd::GDScript::2575163872143951871::1789041129::0::1::::<>MeshInstance3D<><>0<>0<><>::
+sfondo_2.gd::GDScript::5837991042388001296::1788792657::0::1::::<>Area3D<><>0<>0<><>::
+::res://tscn/::1789046531
+game.tscn::PackedScene::8370572584255577160::1788772137::0::1::::<><><>0<>0<><>::uid://dy1kidj8wmew7::::res://tscn/scena_3a.tscn<>uid://u45prawejdph::::res://cavia/Cavia.tscn
+scena_3a.tscn::PackedScene::8898089749279073980::1789046531::0::1::::<><><>0<>0<><>::uid://dxlptq0bc8uq3::::res://blender_scene/scena_3a.fbx<>uid://ubxvp36ytrid::::res://script/Area3d_trigger.gd<>uid://u45prawejdph::::res://cavia/Cavia.tscn<>uid://bcxotqc5qvgd0::::res://script/sfondo.gd<>uid://dwfwe1hwvgxr3::::res://asset 2d/scena_3a/camera_1_3a.png<>uid://j75cj46cjw05::::res://asset 2d/scena_3a/camera_2_3a.png<>uid://cr0c8ttf0diva::::res://asset 2d/scena_3a/camera_3_3a.png<>uid://cl1mim3ykjwvo::::res://asset 2d/scena_3a/camera_2b_3a.png

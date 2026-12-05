@@ -23,6 +23,7 @@ tonemap_mode = 2
 glow_enabled = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_272bh"]
+size = Vector3(1, 0.9991455, 1)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lquwl"]
 render_priority = 0
@@ -67,6 +68,7 @@ shader_parameter/sphere_size = 3.0
 shader_parameter/player_pos = Vector3(0, 0, 0)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7mycd"]
+size = Vector3(1, 1.0010986, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4c57u"]
 albedo_texture = ExtResource("1_h2yge")
@@ -224,9 +226,8 @@ transform = Transform3D(1.0000001, 0, -5.9604645e-08, -2.9802322e-08, 1.0000002,
 script = ExtResource("3_7mycd")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="camera 1/Area3D" unique_id=567421152]
-transform = Transform3D(5.11143, 17.292345, 0.011362988, -3.5801291, 12.172181, 3.3011117, 3.6126456, -12.403789, 3.2553172, -7.1454268, -4.040998, -38.016)
+transform = Transform3D(5.11143, 17.292318, 0.011362974, -3.5801294, 12.17213, 3.3011117, 3.6126454, -12.403788, 3.2553172, -7.152812, -4.046199, -38.010693)
 shape = SubResource("BoxShape3D_272bh")
-debug_color = Color(0, 0.6, 0.69803923, 0.6313726)
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=192157074]
 use_collision = true
@@ -267,16 +268,18 @@ transform = Transform3D(1, 7.1054274e-15, -1.4210855e-14, 0, 1, 3.996806e-15, 0,
 script = ExtResource("3_7mycd")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="camera_2/Area3D" unique_id=1602232213]
-transform = Transform3D(0.017921034, 18.159851, 0.032373086, -5.077441, -0.05411584, 3.4419804, 5.109928, -0.11744342, 3.4199824, -3.899, -1.748, -28.445)
+transform = Transform3D(0.017921034, 18.159851, 0.032373138, -5.077441, -0.05411584, 3.4419804, 5.109928, -0.117443405, 3.4199824, -3.8890243, -1.7480278, -28.44506)
 shape = SubResource("BoxShape3D_7mycd")
 
 [node name="Cavia" parent="." unique_id=1288774024 instance=ExtResource("3_lquwl")]
-transform = Transform3D(-4.371139e-08, -4.371139e-08, -1, 4.371139e-08, 1, -4.371139e-08, 1, -4.371139e-08, -4.3711385e-08, 5, 5.155, -29)
+transform = Transform3D(0.0016414039, 4.363958e-08, 0.9999986, 4.371139e-08, 1, -4.371139e-08, -0.9999986, 4.3783068e-08, 0.0016414039, 3.0403402, 5.155, -18.738077)
 
 [node name="sfondo_1A" type="MeshInstance3D" parent="." unique_id=15631477]
 transform = Transform3D(-1943.723, 1374.4196, -1374.4197, 0, 1943.723, 1943.723, 1943.723, 1374.4197, -1374.4197, 15.301841, -12.589887, -4.8676043)
 visible = false
 material_override = SubResource("StandardMaterial3D_4c57u")
+cast_shadow = 0
+gi_mode = 0
 mesh = SubResource("ArrayMesh_efxa6")
 script = ExtResource("6_5vw27")
 
@@ -292,7 +295,6 @@ script = ExtResource("6_5vw27")
 
 [node name="sfondo_2A" type="MeshInstance3D" parent="." unique_id=1488849633]
 transform = Transform3D(0.0001607202, -954.3365, 954.33636, 2.910383e-11, 954.3363, 954.3364, -1349.6353, -8.106231e-05, 8.106232e-05, -7.0559597, 8.340981, 6.2115498)
-visible = false
 material_override = SubResource("StandardMaterial3D_5vw27")
 mesh = SubResource("ArrayMesh_4c57u")
 script = ExtResource("6_5vw27")

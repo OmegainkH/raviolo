@@ -23,7 +23,7 @@ material_override = SubResource("StandardMaterial3D_7pcdf")
 mesh = SubResource("CapsuleMesh_kf6ln")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="Mesh" unique_id=1493516715]
-transform = Transform3D(0.6, 0, 0, 0, 0.5, 0, 0, 0, 1, 0.3, 0.39999998, -1.4901161e-08)
+transform = Transform3D(0.6, 0, 0, 0, 0.5, 0, 0, 0, 1, 0.09878415, 0.39999998, -1.4901161e-08)
 size = Vector3(1, 1, 0.6)
 
 [node name="Head" type="Node3D" parent="." unique_id=981410263]

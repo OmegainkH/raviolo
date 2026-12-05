@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dri1dwjpd3qgm"]
+
+[ext_resource type="PackedScene" uid="uid://dy1kidj8wmew7" path="res://tscn/scena_3a.tscn" id="1_juix7"]
+[ext_resource type="PackedScene" uid="uid://u45prawejdph" path="res://cavia/Cavia.tscn" id="2_ivtoj"]
+
+[node name="Node3D" type="Node3D" unique_id=85815238]
+
+[node name="scena_3a" parent="." unique_id=1665918671 instance=ExtResource("1_juix7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20910645, 0, -0.19604492)
+
+[node name="cavia" parent="scena_3a" unique_id=1288774024 instance=ExtResource("2_ivtoj")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, -1.9653182, -0.050839752, -16.76413)

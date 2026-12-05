@@ -1,7 +1,7 @@
 extends CharacterBody3D
 
 @export var turn_speed = 150
-@export var move_speed = 10
+@export var move_speed = 5
 
 @export_multiline var health: String
 
